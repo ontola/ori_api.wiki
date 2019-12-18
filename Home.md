@@ -2,6 +2,11 @@
 In the container
 `./bin/ori_api`
 
+## Cleanup
+This is needed when getting disk space full errors while seemingly still having space left. This is because the FS inodes are depleted (`df -ih`). Deleting old versions will free up inodes.
+
+`./bin/ori_api --clean-old-versions`
+
 ## Re-process
 [Install kafka](https://kafka.apache.org/quickstart#quickstart_download) (includes the cli tools)
 
@@ -18,5 +23,3 @@ sasl.jaas.config=org.apache.kafka.common.security.plain.PlainLoginModule require
 security.protocol=SASL_SSL
 ```
 
-## Cleanup
-`./bin/ori_api --clean-old-versions`
