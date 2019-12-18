@@ -1,7 +1,10 @@
 ## Import
+In the container
 `./bin/ori_api`
 
 ## Re-process
+[Install kafka](https://kafka.apache.org/quickstart#quickstart_download) (includes the cli tools)
+
 `kafka-consumer-groups --bootstrap-server="<server without http but with port>" --command-config kafka.props --group ori_api --topic ori-delta --reset-offsets --execute --to-datetime "2019-10-01T01:00:00.000Z"`
 
 With file kafka.props
