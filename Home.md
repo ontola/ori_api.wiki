@@ -10,7 +10,7 @@ This is needed when getting disk space full errors while seemingly still having 
 ## Re-process
 #### Prerequisites
 1. [Install kafka](https://kafka.apache.org/quickstart#quickstart_download) (includes the cli tools)
-2. With file kafka.props
+2. Create a kafka.props file (prevents leaking information to history)
 ```
 ssl.endpoint.identification.algorithm=https
 sasl.mechanism=PLAIN
